@@ -1,0 +1,7 @@
+TradeX web version - source code
+Repository: https://github.com/saifullahshafin/open-source-tradingview
+Built from commit: f8532c31af5060ee4dbafcce11fef0ea8f984aeb  (https://github.com/saifullahshafin/open-source-tradingview/tree/f8532c31af5060ee4dbafcce11fef0ea8f984aeb)
+Built (UTC): 2026-12-18 15:25
+Includes 2 changed file(s) not yet committed; they are published with the next push:
+  hub/web/data/instruments.json
+  hub/web/data/symbols.json
