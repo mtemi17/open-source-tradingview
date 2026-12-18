@@ -1,4 +1,5 @@
 websockets>=12,<18
+websocket-client>=1.8,<2   # TradingView guest feed plugin (hub/feeds/tv.py)
 # Order flow (delta, footprint, session volume profile):
 numpy>=1.26
 pandas>=2.1
